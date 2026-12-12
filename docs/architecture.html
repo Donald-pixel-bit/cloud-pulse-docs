@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>System Architecture - CloudPulse</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>System Architecture</h1>
+      <nav>
+        <a href="index.html">Home</a> |
+        <a href="architecture.html">System Architecture</a>
+      </nav>
+    </header>
+    <main>
+      <h2>Data Ingestion Pipeline</h2>
+      <ul>
+        <li><strong>Edge Collectors: </strong >Gather health checks every 15 seconds.</li>
+        <li><strong>Event Broker:</strong> Streams metrics into time-series storage. </li>
+        <li><strong>Alert Engine:</strong> Evaluates threshold rules and triggers PagerDuty webhooks.</li>
+      </ul>
+    </main>
+  </body>
+</html>
